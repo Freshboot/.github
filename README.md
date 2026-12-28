@@ -12,12 +12,12 @@
 
 ## Overview
 
-This has the Freshboot org profile, the one you see at [github.com/Freshboot](https://github.com/Freshboot) (it's in `profile/README.md`). It also has the files every repo gets if it doesn't have its own: `SECURITY.md`, `CONTRIBUTING.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, the pull request template and the issue forms in `.github/ISSUE_TEMPLATE`.
+The [Freshboot](https://github.com/Freshboot) org profile (`profile/README.md`) and the default files for every repo: `SECURITY.md`, `CONTRIBUTING.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, the pull request template and the issue forms.
 
-The app is over in [Freshboot/Freshboot](https://github.com/Freshboot/Freshboot).
+The app is in [Freshboot/Freshboot](https://github.com/Freshboot/Freshboot).
 
 <br />
 
 ## Support
 
-[SUPPORT.md](SUPPORT.md) says where to open an issue.
+See [SUPPORT.md](SUPPORT.md).
