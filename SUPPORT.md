@@ -1,6 +1,6 @@
 # Getting help with Freshboot
 
-Freshboot is in development and has no release yet. Open issues on [Freshboot/Freshboot](https://github.com/Freshboot/Freshboot/issues/new/choose), also for the docs and the GitHub Action.
+Freshboot is free and looked after by a very small team. Open issues on [Freshboot/Freshboot](https://github.com/Freshboot/Freshboot/issues/new/choose), also for the docs and the GitHub Action.
 
 | What it's about | Form |
 | --- | --- |

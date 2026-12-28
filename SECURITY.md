@@ -53,7 +53,7 @@ Out of scope:
 
 ## Supported versions
 
-There is no release yet. Until there is one, test the newest commit on `main`. After that, only the latest release gets security fixes.
+Only the latest release gets security fixes. A fix is always a new release.
 
 ## Safe harbor
 

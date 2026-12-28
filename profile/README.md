@@ -1,10 +1,16 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Freshboot/Freshboot/main/public/icon.svg" width="120" alt="Freshboot Logo" />
+<img src="https://raw.githubusercontent.com/Freshboot/Freshboot/main/public/icon.svg" width="120" height="120" alt="Freshboot Logo" />
 
 <h1>Freshboot</h1>
 
 <p>Test your app on brand new computers and phones, right in your browser</p>
+
+<p>
+  <a href="https://github.com/Freshboot/Freshboot/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Freshboot/Freshboot?style=flat&label=Release&color=3574f0&labelColor=1a1a1a" /></a>
+  <a href="https://github.com/Freshboot/Freshboot"><img alt="Stars" src="https://img.shields.io/github/stars/Freshboot/Freshboot?style=flat&label=Stars&color=3574f0&labelColor=1a1a1a" /></a>
+  <img alt="License" src="https://img.shields.io/github/license/Freshboot/Freshboot?style=flat&label=License&color=3574f0&labelColor=1a1a1a" />
+</p>
 
 </div>
 
@@ -12,9 +18,9 @@
 
 ## Overview
 
-[Freshboot](https://github.com/Freshboot/Freshboot) is a free, open source, self hosted web app. The plan: you give it an app and pick systems, and clean Windows, Linux and Android machines open in your browser with the app installed. When you close them, everything on them is gone, but the screenshots, video and logs stay.
+[Freshboot](https://github.com/Freshboot/Freshboot) is a free, open source, self hosted web app. You give it an app and pick systems, and clean Windows, Linux and Android machines open in your browser with the app installed. When you close them, everything on them is gone, but the screenshots, video and logs stay.
 
-It is in early development. There is no release yet.
+This is version 0.1.0 and it is young. [Install it](https://github.com/Freshboot/Freshboot#install) with one Docker command, or read the docs at [docs.freshboot.site](https://docs.freshboot.site/).
 
 <br />
 
@@ -23,6 +29,7 @@ It is in early development. There is no release yet.
 - [Freshboot](https://github.com/Freshboot/Freshboot): the server, web app, host program and command line tool
 - [Docs](https://github.com/Freshboot/Docs): the source for the website and the docs
 - [Action](https://github.com/Freshboot/Action): the GitHub Action
+- [.github](https://github.com/Freshboot/.github): this page, the security policy, how to get help and how decisions are made
 
 <br />
 
