@@ -18,21 +18,21 @@
 
 ## Overview
 
-[Freshboot](https://github.com/Freshboot/Freshboot) is a free, open source, self hosted web app. You give it an app and pick systems, and clean Windows, Linux and Android machines open in your browser with the app installed. When you close them, everything on them is gone, but the screenshots, video and logs stay.
+[Freshboot](https://github.com/Freshboot/Freshboot) is a free, open source web app you host yourself. Give it your app, pick some systems, and clean Windows, Linux and Android machines open in your browser with the app already installed. Close them and they're gone, but you keep the screenshots, video and logs.
 
-This is version 0.1.0 and it is young. [Install it](https://github.com/Freshboot/Freshboot#install) with one Docker command, or read the docs at [docs.freshboot.site](https://docs.freshboot.site/).
+It's version 0.1.0 so it's still pretty new. You can [install it](https://github.com/Freshboot/Freshboot#install) with one Docker command, the docs are at [docs.freshboot.site](https://docs.freshboot.site/).
 
 <br />
 
 ## Repos
 
-- [Freshboot](https://github.com/Freshboot/Freshboot): the server, web app, host program and command line tool
-- [Docs](https://github.com/Freshboot/Docs): the source for the website and the docs
-- [Action](https://github.com/Freshboot/Action): the GitHub Action
-- [.github](https://github.com/Freshboot/.github): this page, the security policy, how to get help and how decisions are made
+- [Freshboot](https://github.com/Freshboot/Freshboot) is the app (server, web app, host program and command line tool)
+- [Docs](https://github.com/Freshboot/Docs) is the website and docs
+- [Action](https://github.com/Freshboot/Action) is the GitHub Action
+- [.github](https://github.com/Freshboot/.github) is this page, the security policy, how to get help and how decisions get made
 
 <br />
 
 ## Support
 
-Bugs and ideas go in [Freshboot](https://github.com/Freshboot/Freshboot/issues/new/choose). Security problems go through a private report, see [SECURITY.md](https://github.com/Freshboot/.github/blob/main/SECURITY.md).
+Put bugs and ideas in [Freshboot](https://github.com/Freshboot/Freshboot/issues/new/choose). If it's a security problem report it privately, see [SECURITY.md](https://github.com/Freshboot/.github/blob/main/SECURITY.md).
